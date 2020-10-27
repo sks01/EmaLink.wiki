@@ -12,7 +12,7 @@ Micro USB charging port to make it easier to find chargers for your EmaLink
 A case made of TPU that cannot be shattered or broken. Certain case options are splash proof 
 Different shapes, sizes and colors to serve different needs
 
-#EMALINK Medtronic Maxx
+# EMALINK Medtronic Maxx
 An oval shaped EmaLink with up to 9 days battery life. Pocket friendly design with a huge battery. You may want it for a long cable-free vacation
 
 Size: 55x40x21 mm, oval design
@@ -20,7 +20,7 @@ Weight: 34g
 Battery life: 
 AndroidAPS/Loop with Medtronic pump - up to 9 days
 
-#EMALINK Medium
+# EMALINK Medium
 A splash-proof square shaped EmaLink with up to 6 days battery life.
 
 Size: 45x40x19mm, square with 2 caps, splash proof
@@ -30,7 +30,7 @@ Loop with Omnipod pump - up to 7 days
 Loop with Medtronic pump - up to 5 days
 AndroidAPS with Medtronic pump - up to 3 days
 
-#EMALINK XS
+# EMALINK XS
 A splash-proof square-shaped EmaLink with up to 4 days of battery life. A good choice when size is important for you but you still want it to survive through potential accidents.
 
 Size: 43x40x14mm, square with 2 caps, splash-proof
@@ -40,7 +40,7 @@ Loop with Omnipod pump - up to 4 days
 Loop with Medtronic pump - up to 3 days
 AndroidAPS with Medtronic pump - up to 2 days
 
-#EMALINK 3XS
+# EMALINK 3XS
 The smallest EmaLink, with up to 3 days of battery life. The perfect choice when size is what really matters for you.
 
 Size: 42x40x11mm, square with no extenal caps
