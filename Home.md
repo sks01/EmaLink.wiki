@@ -16,9 +16,9 @@ Different shapes, sizes and colors to serve different needs
 An oval shaped EmaLink with up to 9 days battery life. Pocket friendly design with a huge battery. You may want it for a long cable-free vacation
 
 * Size: 55x40x21 mm, oval design
-* * Weight: 34g 
-* * Battery life: 
-* * AndroidAPS/Loop with Medtronic pump - up to 9 days
+* Weight: 34g 
+* Battery life: 
+  * AndroidAPS/Loop with Medtronic pump - up to 9 days
 
 ### EmaLink Medium
 A splash-proof square shaped EmaLink with up to 6 days battery life.
