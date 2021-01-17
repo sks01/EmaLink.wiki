@@ -1,0 +1,2 @@
+EmaLink is a device that enables communication from a phone to an insulin pump. The communication from the phone to EmaLink is done via Bluetooth, over the 2.4Ghz band. The communication from EmaLink to the pump is done on 433Mhz (for Omnipod), on 868Mhz (for Medtronic WW pumps), or on 916Mhz (for Medtronic NA or CA pumps). As such, there are 2 factors that limit the communication range:
+* the distance between the phone and EmaLink; According to the Bluetooth specification for class 2 devices (as most phones), communication works up to 30ft or ~10m.
