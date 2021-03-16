@@ -6,6 +6,7 @@
 * Learn some electronics or programming in the process
 
 # What are the prerequisites to join?
+* You or someone close to you is a looper and you are familiar with using Loop/AAPS and Riley/Orange/EmaLink
 * Own or be willing to purchase a CC Debugger (10->50Euro)
 * Be able to execute the firmware update as described in these documents [v4.x](https://github.com/sks01/EmaLink/blob/master/EmaLink%203_7%203_8%20-%20firmware%20update%20guide.docx) [v5.0](https://github.com/sks01/EmaLink/blob/master/EmaLink%205_0%20-%20firmware%20update%20guide.pdf)
 * Be willing to play with a potentially unstable device
