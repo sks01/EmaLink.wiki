@@ -16,9 +16,6 @@
 * Flash a new firmware on my EmaLink 
 * Use EmaLink and report results or issues
 
-# I want to join, how do I do it?
-Just fill [this form](https://forms.gle/QTeB9Hj8jMj853eX7), someone will contact you for further details. Yes, this will be a complex process, with many tests on the way :)
-
 # Features currently in Beta testing
 * New firmware versions that give EmaLink up to 50% more battery life
 * Green LED "silent mode"
