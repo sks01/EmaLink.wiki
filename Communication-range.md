@@ -32,6 +32,7 @@ In the end, you should have a document with test results at each distance you te
 # Test results
 Following the procedure above, different users have tested the range and shared them with me.  
 **Disclaimer: as the procedure is conducted by different users, in different conditions with different *Links, the results can vary widely** 
+![Robert range tests Omnipod](https://github.com/sks01/EmaLink/blob/master/pictures/Robert_range_tests.png)
 
 ## EmaLink Maxx Omnipod
 * Robert: 55ft/17m
