@@ -34,25 +34,25 @@ Following the procedure above, different users have tested the range and shared 
 **Disclaimer: as the procedure is conducted by different users, in different conditions with different *Links, the results can vary widely** 
 
 ## EmaLink Maxx Omnipod
-### Robert: 55ft/17m
+* Robert: 55ft/17m
 
 ## EmaLink Standard Omnipod
-### Robert: 60ft/18.5m
+* Robert: 60ft/18.5m
 
 ## EmaLink Micro Omnipod
-### Robert: 55ft/17m
+* Robert: 55ft/17m
 
 ## EmaLink Nano Omnipod
-### Robert: 25ft/7.5m
+* Robert: 25ft/7.5m
 
 ## EmaLink Pico Omnipod
-### Robert: 20ft/6m
+* Robert: 20ft/6m
 
 ## OrangeLink Pro Omnipod
-### Robert: 45ft/13.5m
+* Robert: 45ft/13.5m
 
 ## RileyLink W2 Omnipod
-### Robert: 20ft/6m
+* Robert: 20ft/6m
 
 ## Looplink Omnipod
-### Robert: 25ft/7.5m
+* Robert: 25ft/7.5m
